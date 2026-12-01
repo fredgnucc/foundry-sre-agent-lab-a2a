@@ -7,3 +7,10 @@ lab.*.yaml
 !lab.local.example.yaml
 .edge-tunnel/
 logs/
+
+# Private, local only
+AGENTS.md
+labtest.py
+notes/
+docs/gcp/
+gcp.local.yaml
