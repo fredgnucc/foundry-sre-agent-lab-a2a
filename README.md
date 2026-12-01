@@ -385,3 +385,8 @@ Only the external resource:
 ```powershell
 python lab.py down external --yes
 ```
+
+## Roadmap: Google Cloud
+
+Planned, not implemented: the same incident story on GCP (ADK agents on Cloud Run, scale to zero).
+Plan and phases: [docs/gcp/brief.md](docs/gcp/brief.md).
